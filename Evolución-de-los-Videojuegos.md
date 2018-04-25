@@ -63,3 +63,6 @@ Llegamos a uno de los puntos álgidos en el que ya solo nos encontramos con tres
 
 Sigue la carrera entre  _Playstation_  y  _Xbox_, lanzando esta primera el 29 de Noviembre en Europa la  _Playstation 4_ a un precio de 399 euros cuyo juego más vendido es el  _Call of Duty: Ghost_  
 y  _Xbox One_  lanzada el 22 de Diciembre de 2013 a un precio de 499 euros, precio que recibió grandes críticas que hicieron que mucha gente se decantara por la máquina de Sony.
+
+[INICIO](https://nathgr.github.io/proyecto-integrador/)
+
