@@ -36,3 +36,5 @@ Tras más de 20 años apostando por las portátiles, Pokémon para Nintendo Swit
 ## The Last of Us Part II
 ![](https://cdn.images.dailystar.co.uk/dynamic/184/photos/920000/620x/The-Last-of-Us-2-PS4-Release-date-Game-Trailer-E3-2018-news-and-Naughty-Dog-updates-660177.jpg)
 Desarrollado por Naughty Dog, The Last of Us Part 2 es la secuela de la aclamada aventura protagonizada por Joel y Ellie, que volverán en esta segunda parte, aunque con roles intercambiados, pues la ahora adulta Ellie seré el personaje controlable y protagonista principal de la aventura. Tras el teaser de presentación y un tráiler críptico que mostraba a varios personajes desconocidos, el juego se ha convertido sin demasiada dificultad es uno de los más esperados de... ¿2018? A pesar de que aún no se sabe nada relativo a la fecha, cruzamos los dedos para verlo más pronto que tarde.
+
+[INICIO](https://nathgr.github.io/proyecto-integrador/)
